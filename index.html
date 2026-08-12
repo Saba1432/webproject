@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Cafe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+        
+            <img src="./2542d822e378e0c55453ba92ecb50e7c.jpg" alt="">
+            <div>
+                <h2>The Reading Room</h2>
+
+                <p>BOOK CAFE</p>
+            </div>
+        </div>
+        <div class="menu">
+            <a href="#">Home</a>
+
+            <a href="#">About</a>
+
+            <a href="#">Books</a>
+
+            <a href="#">Menu</a>
+
+            <a href="#">Contact</a>
+        </div>
+        <button id="reserveBtn">Reserve seats</button>
+    </header>
+<div class="banner">
+
+    <img src="./8639f2b13932a233f5efd649fadc211b.jpg" alt="banner">
+
+    <div class="bannerText">
+
+        <h1>Welcome to The Reading Room</h1>
+
+        <p>Where great books meet great coffee.</p>
+
+        <button id="exploreMenuBtn">Explore Menu</button>
+
+    </div>
+
+</div>
+<br>
+<div class="features">
+    <div class="benefits">
+        <img src="./coffe.jpg" alt="">
+        <h3>Great coffe</h3>
+        <p>Good day starts With coffe.</p>
+    </div>
+    <div class="benefits">
+        <img src="./chair.jpg" alt="">
+        <h3>Cozy Corners</h3>
+        <p>A quiet corner for books and meaningful connections.</p>
+    </div>
+    <div class="benefits">
+        <img src="./books.jpg" alt="">
+        <h3>Great Books</h3>
+        <p>Discover stories that inspire and entertain.</p>
+    </div>
+    <div class="benefits">
+        <img src="./community.jpg" alt="">
+        <h3>community</h3>
+        <p>Books, coffee, and a community to call your own.</p>
+
+    </div>
+</div><br><br>
+<div class="featured-books">
+
+    <div class="book-header">
+        <h2>Featured Books</h2>
+        <a href="books.html" target="_blank">
+    <button>View All</button>
+</a>
+    </div>
+
+    <div class="book-list">
+
+        <div class="book-item">
+            <img src="./crime.jpg" alt="">
+            <h4>Crime And Punnishment</h4>
+            <p>Fydor Dostovesky</p>
+            <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="book-item">
+            <img src="./book2.jpg" alt="">
+            <h4>1984</h4>
+            <p>George Orwell</p>
+            <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="book-item">
+            <img src="./book3.png" alt="">
+            <h4>The Stranger</h4>
+            <p>Albert Camus</p>
+            <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="book-item">
+            <img src="./book4.jpg" alt="">
+            <h4>Charlotte Bronte</h4>
+            <p>Jane Eyre</p>
+            <div class="stars">★★★★★</div>
+        </div>
+
+    </div>
+
+</div>
+<div class="mood-section">
+
+    <h2>📚 Pick a Book for Your Mood</h2>
+
+    <p>How are you feeling today?</p>
+
+    <div class="mood-buttons">
+
+        <button onclick="recommendBook('happy')">
+            😊 Happy
+        </button>
+
+        <button onclick="recommendBook('calm')">
+            🌙 Calm
+        </button>
+
+        <button onclick="recommendBook('thoughtful')">
+            🧠 Thoughtful
+        </button>
+
+        <button onclick="recommendBook('exciting')">
+            🔥 Exciting
+        </button>
+
+    </div>
+
+    <div id="moodResult"></div>
+
+</div>
+
+<div class="footer">
+
+    <div class="footer-card">
+        <h3>Today's Special</h3>
+
+        <div class="footer-item">
+            <img src="./capcino.jpg" alt="">
+            <div>
+                <h4>Caramel Macchiato</h4>
+                <p>$4.75</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-card">
+        <h3>Upcoming Events</h3>
+
+        <div class="footer-item">
+    
+            <div>
+                <h4>Book Club Meeting</h4>
+                <p>May 24, 4:00 PM</p>
+                <button id="joinBtn">Join Now</button>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <div class="footer-card">
+        <h3>Opening Hours</h3>
+
+        <p>🕒 Monday - Friday</p>
+        <p>8:00 AM - 11:00 PM</p>
+
+        <br>
+
+        <p>🕒 Saturday - Sunday</p>
+        <p>9:00 AM - 12:00 AM</p>
+    </div>
+
+    <div class="footer-card">
+        <h3>Contact</h3>
+
+        <p>📍 Book Cafe</p>
+        <p>Main Street</p>
+        <p>📞 9230414433599</p>
+        <p>✉ bookcafe@.com</p>
+    </div>
+
+</div>
+
+<div id="reservationForm">
+
+    <div class="formBox">
+
+        <h2>Reserve Your Seat</h2>
+
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label>Number of People</label>
+        <input type="number" id="people" min="1">
+
+        <button id="submitBtn">Reserve</button>
+        <button id="closeBtn">Close</button>
+
+        <p id="output"></p>
+
+    </div>
+
+</div>
+<p id="successMessage"></p>
+<p id="joinMessage"></p>
+<script src="script.js"></script>
+
+</body>
+
+<footer class="copyright">
+    <p> 2026 The Reading Room Book Cafe. All Rights Reserved.</p>
+    <p>Designed & Developed by Saba Nazeer Tunio</p>
+</footer>
+
+</html>
+
+
